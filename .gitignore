@@ -1,0 +1,26 @@
+# General
+.DS_Store
+node_modules/
+dist/
+tmp/
+
+# Go
+backend/bin/
+backend/*.exe
+backend/*.test
+backend/config.yaml  <-- 绝对不能上传生产环境配置
+backend/.env
+
+# Frontend
+frontend/.next/
+frontend/out/
+frontend/.env.local
+
+# Solidity
+contracts/cache/
+contracts/artifacts/
+
+# Keys & Secrets
+*.pem
+*.key
+wallet_seeds.txt
